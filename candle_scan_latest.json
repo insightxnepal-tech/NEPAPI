@@ -1,74 +1,10 @@
 {
-  "as_of": "2026-11-27",
-  "generated_at": "2026-11-29T19:14:31Z",
+  "as_of": "2026-12-01",
+  "generated_at": "2026-12-01T00:03:25Z",
   "scanned": 356,
   "skipped": 29,
   "entries": [],
-  "exits": [
-    {
-      "signal": {
-        "symbol": "GLH",
-        "date": "2026-11-27",
-        "open": 263.0,
-        "high": 264.0,
-        "low": 256.1,
-        "close": 257.9,
-        "volume": 25591.0,
-        "ema20": 262.44,
-        "ema200": 263.05,
-        "rsi": 43.9,
-        "vol_ma20": 63455.0,
-        "atr": 7.7,
-        "above_200": false,
-        "rsi_dip": true,
-        "green_near_20": false,
-        "volume_ok": false,
-        "entry": false,
-        "exit_reasons": [
-          "Close below 20 EMA (262.44)",
-          "Close below 200 EMA (263.05)"
-        ]
-      },
-      "position": {
-        "entry_date": "2026-11-25",
-        "entry_price": 267.6,
-        "ema20": 262.91,
-        "ema200": 263.14,
-        "rsi": 54.9
-      }
-    },
-    {
-      "signal": {
-        "symbol": "RIDI",
-        "date": "2026-11-27",
-        "open": 336.8,
-        "high": 336.0,
-        "low": 325.6,
-        "close": 330.0,
-        "volume": 106296.0,
-        "ema20": 332.55,
-        "ema200": 326.97,
-        "rsi": 45.5,
-        "vol_ma20": 137332.0,
-        "atr": 7.61,
-        "above_200": true,
-        "rsi_dip": true,
-        "green_near_20": false,
-        "volume_ok": false,
-        "entry": false,
-        "exit_reasons": [
-          "Close below 20 EMA (332.55)"
-        ]
-      },
-      "position": {
-        "entry_date": "2026-11-25",
-        "entry_price": 336.1,
-        "ema20": 332.39,
-        "ema200": 326.87,
-        "rsi": 52.2
-      }
-    }
-  ],
+  "exits": [],
   "open_positions": {
     "UHEWA": {
       "entry_date": "2026-11-25",
@@ -78,6 +14,6 @@
       "rsi": 54.8
     }
   },
-  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-11-27*\n\n\ud83d\udfe2 *ENTRY FOUND:* none\n\n\ud83d\uded1 *EXIT FOUND (2)*\n\n\u2022 *GLH* @ Rs 257.90 | P/L -3.6%\n  Entered Rs 267.6 on 2026-11-25\n  Reason: Close below 20 EMA (262.44); Close below 200 EMA (263.05)\n\n\u2022 *RIDI* @ Rs 330.00 | P/L -1.8%\n  Entered Rs 336.1 on 2026-11-25\n  Reason: Close below 20 EMA (332.55)\n\n_Scanned 356 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
+  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-01*\n\n\ud83d\udfe2 *ENTRY FOUND:* none\n\n\ud83d\uded1 *EXIT FOUND:* none\n\n_Scanned 356 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
   "telegram_ok": true
 }
