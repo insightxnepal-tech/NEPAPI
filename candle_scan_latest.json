@@ -1,9 +1,50 @@
 {
   "as_of": "2026-12-01",
-  "generated_at": "2026-12-01T00:03:25Z",
+  "generated_at": "2026-12-02T08:37:38Z",
   "scanned": 356,
   "skipped": 29,
-  "entries": [],
+  "entries": [
+    {
+      "symbol": "DDBL",
+      "date": "2026-12-01",
+      "open": 864.5,
+      "high": 876.0,
+      "low": 860.0,
+      "close": 869.0,
+      "volume": 9934.0,
+      "ema20": 865.58,
+      "ema200": 853.69,
+      "rsi": 54.1,
+      "vol_ma20": 9171.0,
+      "atr": 11.1,
+      "above_200": true,
+      "rsi_dip": true,
+      "green_near_20": true,
+      "volume_ok": true,
+      "entry": true,
+      "exit_reasons": []
+    },
+    {
+      "symbol": "GVL",
+      "date": "2026-12-01",
+      "open": 535.0,
+      "high": 561.9,
+      "low": 525.1,
+      "close": 550.0,
+      "volume": 1263156.0,
+      "ema20": 549.78,
+      "ema200": 509.8,
+      "rsi": 52.4,
+      "vol_ma20": 213620.0,
+      "atr": 14.38,
+      "above_200": true,
+      "rsi_dip": true,
+      "green_near_20": true,
+      "volume_ok": true,
+      "entry": true,
+      "exit_reasons": []
+    }
+  ],
   "exits": [],
   "open_positions": {
     "UHEWA": {
@@ -12,8 +53,22 @@
       "ema20": 593.34,
       "ema200": 594.32,
       "rsi": 54.8
+    },
+    "DDBL": {
+      "entry_date": "2026-12-01",
+      "entry_price": 869.0,
+      "ema20": 865.58,
+      "ema200": 853.69,
+      "rsi": 54.1
+    },
+    "GVL": {
+      "entry_date": "2026-12-01",
+      "entry_price": 550.0,
+      "ema20": 549.78,
+      "ema200": 509.8,
+      "rsi": 52.4
     }
   },
-  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-01*\n\n\ud83d\udfe2 *ENTRY FOUND:* none\n\n\ud83d\uded1 *EXIT FOUND:* none\n\n_Scanned 356 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
+  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-01*\n\n\ud83d\udfe2 *ENTRY FOUND (2)*\n_Price > 200 EMA \u00b7 RSI 38\u201348 \u00b7 green 20 EMA bounce \u00b7 vol > MA20_\n\n\u2022 *DDBL* @ Rs 869.00\n  200 EMA 853.69 | 20 EMA 865.58 | RSI 54.1\n  Vol 1.1\u00d7 MA20 | O 864.50 H 876.00 L 860.00\n\n\u2022 *GVL* @ Rs 550.00\n  200 EMA 509.80 | 20 EMA 549.78 | RSI 52.4\n  Vol 5.9\u00d7 MA20 | O 535.00 H 561.90 L 525.10\n\n\ud83d\uded1 *EXIT FOUND:* none\n\n_Scanned 356 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
   "telegram_ok": true
 }
