@@ -1,51 +1,65 @@
 {
-  "as_of": "2026-12-01",
-  "generated_at": "2026-12-02T08:37:38Z",
+  "as_of": "2026-12-02",
+  "generated_at": "2026-12-03T13:18:26Z",
   "scanned": 356,
   "skipped": 29,
   "entries": [
     {
-      "symbol": "DDBL",
-      "date": "2026-12-01",
-      "open": 864.5,
-      "high": 876.0,
-      "low": 860.0,
-      "close": 869.0,
-      "volume": 9934.0,
-      "ema20": 865.58,
-      "ema200": 853.69,
-      "rsi": 54.1,
-      "vol_ma20": 9171.0,
-      "atr": 11.1,
+      "symbol": "RIDI",
+      "date": "2026-12-02",
+      "open": 325.9,
+      "high": 336.0,
+      "low": 324.0,
+      "close": 329.0,
+      "volume": 150831.0,
+      "ema20": 331.2,
+      "ema200": 326.3,
+      "rsi": 45.6,
+      "vol_ma20": 130700.0,
+      "atr": 9.12,
       "above_200": true,
       "rsi_dip": true,
       "green_near_20": true,
       "volume_ok": true,
       "entry": true,
-      "exit_reasons": []
-    },
-    {
-      "symbol": "GVL",
-      "date": "2026-12-01",
-      "open": 535.0,
-      "high": 561.9,
-      "low": 525.1,
-      "close": 550.0,
-      "volume": 1263156.0,
-      "ema20": 549.78,
-      "ema200": 509.8,
-      "rsi": 52.4,
-      "vol_ma20": 213620.0,
-      "atr": 14.38,
-      "above_200": true,
-      "rsi_dip": true,
-      "green_near_20": true,
-      "volume_ok": true,
-      "entry": true,
-      "exit_reasons": []
+      "exit_reasons": [
+        "Close below 20 EMA (331.20)"
+      ]
     }
   ],
-  "exits": [],
+  "exits": [
+    {
+      "signal": {
+        "symbol": "GVL",
+        "date": "2026-12-02",
+        "open": 550.0,
+        "high": 553.8,
+        "low": 540.1,
+        "close": 544.0,
+        "volume": 123183.0,
+        "ema20": 549.23,
+        "ema200": 508.92,
+        "rsi": 49.0,
+        "vol_ma20": 205100.0,
+        "atr": 14.37,
+        "above_200": true,
+        "rsi_dip": true,
+        "green_near_20": false,
+        "volume_ok": false,
+        "entry": false,
+        "exit_reasons": [
+          "Close below 20 EMA (549.23)"
+        ]
+      },
+      "position": {
+        "entry_date": "2026-12-01",
+        "entry_price": 550.0,
+        "ema20": 549.78,
+        "ema200": 509.8,
+        "rsi": 52.4
+      }
+    }
+  ],
   "open_positions": {
     "UHEWA": {
       "entry_date": "2026-11-25",
@@ -61,14 +75,14 @@
       "ema200": 853.69,
       "rsi": 54.1
     },
-    "GVL": {
-      "entry_date": "2026-12-01",
-      "entry_price": 550.0,
-      "ema20": 549.78,
-      "ema200": 509.8,
-      "rsi": 52.4
+    "RIDI": {
+      "entry_date": "2026-12-02",
+      "entry_price": 329.0,
+      "ema20": 331.2,
+      "ema200": 326.3,
+      "rsi": 45.6
     }
   },
-  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-01*\n\n\ud83d\udfe2 *ENTRY FOUND (2)*\n_Price > 200 EMA \u00b7 RSI 38\u201348 \u00b7 green 20 EMA bounce \u00b7 vol > MA20_\n\n\u2022 *DDBL* @ Rs 869.00\n  200 EMA 853.69 | 20 EMA 865.58 | RSI 54.1\n  Vol 1.1\u00d7 MA20 | O 864.50 H 876.00 L 860.00\n\n\u2022 *GVL* @ Rs 550.00\n  200 EMA 509.80 | 20 EMA 549.78 | RSI 52.4\n  Vol 5.9\u00d7 MA20 | O 535.00 H 561.90 L 525.10\n\n\ud83d\uded1 *EXIT FOUND:* none\n\n_Scanned 356 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
+  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-02*\n\n\ud83d\udfe2 *ENTRY FOUND (1)*\n_Price > 200 EMA \u00b7 RSI 38\u201348 \u00b7 green 20 EMA bounce \u00b7 vol > MA20_\n\n\u2022 *RIDI* @ Rs 329.00\n  200 EMA 326.30 | 20 EMA 331.20 | RSI 45.6\n  Vol 1.2\u00d7 MA20 | O 325.90 H 336.00 L 324.00\n\n\ud83d\uded1 *EXIT FOUND (1)*\n\n\u2022 *GVL* @ Rs 544.00 | P/L -1.1%\n  Entered Rs 550.0 on 2026-12-01\n  Reason: Close below 20 EMA (549.23)\n\n_Scanned 356 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
   "telegram_ok": true
 }
