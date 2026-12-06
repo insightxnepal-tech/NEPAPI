@@ -1,23 +1,9 @@
 {
-  "UHEWA": {
-    "entry_date": "2026-11-25",
-    "entry_price": 598.0,
-    "ema20": 593.34,
-    "ema200": 594.32,
-    "rsi": 54.8
-  },
-  "DDBL": {
-    "entry_date": "2026-12-01",
-    "entry_price": 869.0,
-    "ema20": 865.58,
-    "ema200": 853.69,
-    "rsi": 54.1
-  },
-  "RIDI": {
-    "entry_date": "2026-12-02",
-    "entry_price": 329.0,
-    "ema20": 331.2,
-    "ema200": 326.3,
-    "rsi": 45.6
+  "GVL": {
+    "entry_date": "2026-12-04",
+    "entry_price": 543.0,
+    "ema20": 547.41,
+    "ema200": 508.75,
+    "rsi": 49.0
   }
 }
