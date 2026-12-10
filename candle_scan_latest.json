@@ -1,74 +1,128 @@
 {
-  "as_of": "2026-12-07",
-  "generated_at": "2026-12-08T22:25:49Z",
+  "as_of": "2026-12-08",
+  "generated_at": "2026-12-10T01:27:11Z",
   "scanned": 356,
   "skipped": 29,
   "entries": [
     {
-      "symbol": "NABIL",
-      "date": "2026-12-07",
-      "open": 549.0,
-      "high": 565.0,
-      "low": 547.0,
-      "close": 549.9,
-      "volume": 59100.0,
-      "ema20": 552.04,
-      "ema200": 535.05,
-      "rsi": 47.6,
-      "vol_ma20": 46392.0,
-      "atr": 9.45,
+      "symbol": "GVL",
+      "date": "2026-12-08",
+      "open": 538.0,
+      "high": 564.0,
+      "low": 538.1,
+      "close": 548.0,
+      "volume": 694913.0,
+      "ema20": 546.65,
+      "ema200": 509.88,
+      "rsi": 51.9,
+      "vol_ma20": 194416.0,
+      "atr": 16.15,
+      "above_200": true,
+      "rsi_dip": true,
+      "green_near_20": true,
+      "volume_ok": true,
+      "entry": true,
+      "exit_reasons": []
+    },
+    {
+      "symbol": "MLBL",
+      "date": "2026-12-08",
+      "open": 364.2,
+      "high": 367.9,
+      "low": 362.4,
+      "close": 366.9,
+      "volume": 34980.0,
+      "ema20": 369.6,
+      "ema200": 365.6,
+      "rsi": 47.5,
+      "vol_ma20": 27401.0,
+      "atr": 7.12,
       "above_200": true,
       "rsi_dip": true,
       "green_near_20": true,
       "volume_ok": true,
       "entry": true,
       "exit_reasons": [
-        "Close below 20 EMA (552.04)"
+        "Close below 20 EMA (369.60)"
       ]
+    },
+    {
+      "symbol": "RBBF40",
+      "date": "2026-12-08",
+      "open": 9.15,
+      "high": 9.4,
+      "low": 9.13,
+      "close": 9.4,
+      "volume": 55759.0,
+      "ema20": 9.27,
+      "ema200": 8.05,
+      "rsi": 54.3,
+      "vol_ma20": 8379.0,
+      "atr": 0.22,
+      "above_200": true,
+      "rsi_dip": true,
+      "green_near_20": true,
+      "volume_ok": true,
+      "entry": true,
+      "exit_reasons": []
     }
   ],
   "exits": [
     {
       "signal": {
-        "symbol": "GVL",
-        "date": "2026-12-07",
-        "open": 543.0,
-        "high": 544.9,
-        "low": 533.6,
-        "close": 538.0,
-        "volume": 78066.0,
-        "ema20": 546.51,
-        "ema200": 509.39,
-        "rsi": 46.4,
-        "vol_ma20": 169921.0,
-        "atr": 15.0,
+        "symbol": "NABIL",
+        "date": "2026-12-08",
+        "open": 549.9,
+        "high": 565.0,
+        "low": 523.0,
+        "close": 551.0,
+        "volume": 36278.0,
+        "ema20": 551.94,
+        "ema200": 535.31,
+        "rsi": 49.6,
+        "vol_ma20": 46088.0,
+        "atr": 12.17,
         "above_200": true,
         "rsi_dip": true,
-        "green_near_20": false,
+        "green_near_20": true,
         "volume_ok": false,
         "entry": false,
         "exit_reasons": [
-          "Close below 20 EMA (546.51)"
+          "Close below 20 EMA (551.94)"
         ]
       },
       "position": {
-        "entry_date": "2026-12-04",
-        "entry_price": 543.0,
-        "ema20": 547.41,
-        "ema200": 508.75,
-        "rsi": 49.0
+        "entry_date": "2026-12-07",
+        "entry_price": 549.9,
+        "ema20": 552.04,
+        "ema200": 535.05,
+        "rsi": 47.6
       }
     }
   ],
   "open_positions": {
-    "NABIL": {
-      "entry_date": "2026-12-07",
-      "entry_price": 549.9,
-      "ema20": 552.04,
-      "ema200": 535.05,
-      "rsi": 47.6
+    "GVL": {
+      "entry_date": "2026-12-08",
+      "entry_price": 548.0,
+      "ema20": 546.65,
+      "ema200": 509.88,
+      "rsi": 51.9
+    },
+    "MLBL": {
+      "entry_date": "2026-12-08",
+      "entry_price": 366.9,
+      "ema20": 369.6,
+      "ema200": 365.6,
+      "rsi": 47.5
+    },
+    "RBBF40": {
+      "entry_date": "2026-12-08",
+      "entry_price": 9.4,
+      "ema20": 9.27,
+      "ema200": 8.05,
+      "rsi": 54.3
     }
   },
-  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-07*\n\n\ud83d\udfe2 *ENTRY FOUND (1)*\n_Price > 200 EMA \u00b7 RSI 38\u201348 \u00b7 green 20 EMA bounce \u00b7 vol > MA20_\n\n\u2022 *NABIL* @ Rs 549.90\n  200 EMA 535.05 | 20 EMA 552.04 | RSI 47.6\n  Vol 1.3\u00d7 MA20 | O 549.00 H 565.00 L 547.00\n\n\ud83d\uded1 *EXIT FOUND (1)*\n\n\u2022 *GVL* @ Rs 538.00 | P/L -0.9%\n  Entered Rs 543.0 on 2026-12-04\n  Reason: Close below 20 EMA (546.51)\n\n_Scanned 356 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
+  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-08*\n\n\ud83d\udfe2 *ENTRY FOUND (3)*\n_Price > 200 EMA \u00b7 RSI 38\u201348 \u00b7 green 20 EMA bounce \u00b7 vol > MA20_\n\n\u2022 *GVL* @ Rs 548.00\n  200 EMA 509.88 | 20 EMA 546.65 | RSI 51.9\n  Vol 3.6\u00d7 MA20 | O 538.00 H 564.00 L 538.10\n\n\u2022 *MLBL* @ Rs 366.90\n  200 EMA 365.60 | 20 EMA 369.60 | RSI 47.5\n  Vol 1.3\u00d7 MA20 | O 364.20 H 367.90 L 362.40\n\n\u2022 *RBBF40* @ Rs 9.40\n  200 EMA 8.05 | 20 EMA 9.27 | RSI 54.3\n  Vol 6.7\u00d7 MA20 | O 9.15 H 9.40 L 9.13\n\n\ud83d\uded1 *EXIT FOUND (1)*\n\n\u2022 *NABIL* @ Rs 551.00 | P/L +0.2%\n  Entered Rs 549.9 on 2026-12-07\n  Reason: Close below 20 EMA (551.94)\n\n_Scanned 356 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
   "telegram_ok": true
 }
