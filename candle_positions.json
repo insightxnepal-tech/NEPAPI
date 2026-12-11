@@ -6,18 +6,18 @@
     "ema200": 509.88,
     "rsi": 51.9
   },
-  "MLBL": {
-    "entry_date": "2026-12-08",
-    "entry_price": 366.9,
-    "ema20": 369.6,
-    "ema200": 365.6,
-    "rsi": 47.5
+  "DDBL": {
+    "entry_date": "2026-12-10",
+    "entry_price": 853.0,
+    "ema20": 861.33,
+    "ema200": 852.48,
+    "rsi": 42.5
   },
-  "RBBF40": {
-    "entry_date": "2026-12-08",
-    "entry_price": 9.4,
-    "ema20": 9.27,
-    "ema200": 8.05,
-    "rsi": 54.3
+  "NMFBS": {
+    "entry_date": "2026-12-10",
+    "entry_price": 1175.0,
+    "ema20": 1188.26,
+    "ema200": 1169.14,
+    "rsi": 44.9
   }
 }
