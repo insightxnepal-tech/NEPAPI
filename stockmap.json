@@ -1894,16 +1894,6 @@
     "sector": "Promoter Share",
     "internalSector": "Promoter Share"
   },
-  "PCBLP": {
-    "name": "Prime Commercial Bank Promoter Share",
-    "sector": "Promoter Share",
-    "internalSector": "Promoter Share"
-  },
-  "PCBL": {
-    "name": "Prime Commercial Bank Ltd.",
-    "sector": "Commercial Banks",
-    "internalSector": "Banking SubIndex"
-  },
   "PBD93": {
     "name": "6.25% Prime Bank Debenture, 2093",
     "sector": "Commercial Banks",
@@ -2481,11 +2471,6 @@
   },
   "SBCF": {
     "name": "Sunrise Bluechip Fund",
-    "sector": "Commercial Banks",
-    "internalSector": "Banking SubIndex"
-  },
-  "SRBLD83": {
-    "name": "10.25% Sunrise Bank Debenture 2083",
     "sector": "Commercial Banks",
     "internalSector": "Banking SubIndex"
   },
