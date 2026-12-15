@@ -1,106 +1,11 @@
 {
-  "as_of": "2026-12-11",
-  "generated_at": "2026-12-14T02:32:21Z",
+  "as_of": "2026-12-15",
+  "generated_at": "2026-12-15T08:23:02Z",
   "scanned": 356,
   "skipped": 29,
   "entries": [],
-  "exits": [
-    {
-      "signal": {
-        "symbol": "DDBL",
-        "date": "2026-12-11",
-        "open": 853.0,
-        "high": 860.0,
-        "low": 855.0,
-        "close": 859.5,
-        "volume": 2141.0,
-        "ema20": 861.16,
-        "ema200": 852.55,
-        "rsi": 48.5,
-        "vol_ma20": 8701.0,
-        "atr": 11.99,
-        "above_200": true,
-        "rsi_dip": true,
-        "green_near_20": true,
-        "volume_ok": false,
-        "entry": false,
-        "exit_reasons": [
-          "Close below 20 EMA (861.16)"
-        ]
-      },
-      "position": {
-        "entry_date": "2026-12-10",
-        "entry_price": 853.0,
-        "ema20": 861.33,
-        "ema200": 852.48,
-        "rsi": 42.5
-      }
-    },
-    {
-      "signal": {
-        "symbol": "GVL",
-        "date": "2026-12-11",
-        "open": 548.1,
-        "high": 549.0,
-        "low": 530.1,
-        "close": 544.9,
-        "volume": 160352.0,
-        "ema20": 546.87,
-        "ema200": 510.3,
-        "rsi": 49.8,
-        "vol_ma20": 205078.0,
-        "atr": 17.32,
-        "above_200": true,
-        "rsi_dip": false,
-        "green_near_20": false,
-        "volume_ok": false,
-        "entry": false,
-        "exit_reasons": [
-          "Close below 20 EMA (546.87)"
-        ]
-      },
-      "position": {
-        "entry_date": "2026-12-08",
-        "entry_price": 548.0,
-        "ema20": 546.65,
-        "ema200": 509.88,
-        "rsi": 51.9
-      }
-    },
-    {
-      "signal": {
-        "symbol": "NMFBS",
-        "date": "2026-12-11",
-        "open": 1175.0,
-        "high": 1159.0,
-        "low": 1155.0,
-        "close": 1155.0,
-        "volume": 1755.0,
-        "ema20": 1185.09,
-        "ema200": 1169.0,
-        "rsi": 38.6,
-        "vol_ma20": 4567.0,
-        "atr": 21.69,
-        "above_200": false,
-        "rsi_dip": true,
-        "green_near_20": false,
-        "volume_ok": false,
-        "entry": false,
-        "exit_reasons": [
-          "Close below 20 EMA (1185.09)",
-          "Close below 200 EMA (1169.00)"
-        ]
-      },
-      "position": {
-        "entry_date": "2026-12-10",
-        "entry_price": 1175.0,
-        "ema20": 1188.26,
-        "ema200": 1169.14,
-        "rsi": 44.9
-      }
-    }
-  ],
+  "exits": [],
   "open_positions": {},
-  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-11*\n\n\ud83d\udfe2 *ENTRY FOUND:* none\n\n\ud83d\uded1 *EXIT FOUND (3)*\n\n\u2022 *DDBL* @ Rs 859.50 | P/L +0.8%\n  Entered Rs 853.0 on 2026-12-10\n  Reason: Close below 20 EMA (861.16)\n\n\u2022 *GVL* @ Rs 544.90 | P/L -0.6%\n  Entered Rs 548.0 on 2026-12-08\n  Reason: Close below 20 EMA (546.87)\n\n\u2022 *NMFBS* @ Rs 1155.00 | P/L -1.7%\n  Entered Rs 1175.0 on 2026-12-10\n  Reason: Close below 20 EMA (1185.09); Close below 200 EMA (1169.00)\n\n_Scanned 356 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
+  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-15*\n\n\ud83d\udfe2 *ENTRY FOUND:* none\n\n\ud83d\uded1 *EXIT FOUND:* none\n\n_Scanned 356 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
   "telegram_ok": true
 }
