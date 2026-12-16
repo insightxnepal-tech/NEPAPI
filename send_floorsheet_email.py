@@ -19,8 +19,8 @@ def fail(message: str) -> int:
 
 
 def send_email(csv_path: Path) -> int:
-    smtp_host = os.getenv("SMTP_HOST", "smtp.gmail.com")
-    smtp_port_value = os.getenv("SMTP_PORT", "587")
+    smtp_host = os.getenv("SMTP_HOST") or "smtp.gmail.com"
+    smtp_port_value = os.getenv("SMTP_PORT") or "587"
     try:
         smtp_port = int(smtp_port_value)
     except (TypeError, ValueError):
