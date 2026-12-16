@@ -126,6 +126,18 @@ The project consists of three main components:
    - Compatible with Claude Desktop and other MCP clients
    - Enables AI models to query Nepal stock market data
 
+## Scheduled Floorsheet Email
+
+The `daily_floorsheet` GitHub Actions workflow fetches the NEPSE floorsheet at 4:00 PM NPT on Sunday through Thursday and emails today's CSV to `sanishtamang@kit.edu.np`.
+
+Configure these repository secrets before enabling the workflow:
+
+- `SMTP_USERNAME`: SMTP account username
+- `SMTP_PASSWORD`: SMTP account password or app password
+- `SMTP_HOST`: optional; defaults to `smtp.gmail.com`
+- `SMTP_PORT`: optional; defaults to `587`
+- `MAIL_FROM`: optional; defaults to `SMTP_USERNAME`
+
 ## Installation
 
 ```sh

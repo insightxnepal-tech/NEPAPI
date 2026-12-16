@@ -3,7 +3,8 @@ name: Daily NEPSE Floorsheet Fetcher
 on:
   schedule:
     # 4:00 PM NPT is 10:15 AM UTC
-    - cron: '15 10 * * *'
+    # Market days are Sunday through Thursday.
+    - cron: '15 10 * * 0-4'
   workflow_dispatch: # Allow manual trigger
 
 jobs:
@@ -33,6 +34,16 @@ jobs:
           echo "Starting fetcher..."
           python fetch_today.py
           echo "Fetcher finished."
+
+      - name: Email today's floorsheet
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USERNAME: ${{ secrets.SMTP_USERNAME }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          MAIL_TO: sanishtamang@kit.edu.np
+        run: python send_floorsheet_email.py
 
       - name: Commit and push changes
         run: |
