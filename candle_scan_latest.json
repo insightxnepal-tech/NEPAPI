@@ -1,26 +1,105 @@
 {
   "as_of": "2026-12-16",
-  "generated_at": "2026-12-16T20:25:06Z",
+  "generated_at": "2026-12-17T17:20:30Z",
   "scanned": 356,
   "skipped": 29,
-  "entries": [],
-  "exits": [],
-  "open_positions": {
-    "DDBL": {
-      "entry_date": "2026-12-15",
-      "entry_price": 861.0,
-      "ema20": 860.53,
-      "ema200": 852.96,
-      "rsi": 50.2
+  "entries": [
+    {
+      "symbol": "TPC",
+      "date": "2026-12-16",
+      "open": 374.0,
+      "high": 381.0,
+      "low": 372.0,
+      "close": 375.3,
+      "volume": 31162.0,
+      "ema20": 376.39,
+      "ema200": 369.0,
+      "rsi": 48.7,
+      "vol_ma20": 29316.0,
+      "atr": 7.78,
+      "above_200": true,
+      "rsi_dip": true,
+      "green_near_20": true,
+      "volume_ok": true,
+      "entry": true,
+      "exit_reasons": [
+        "Close below 20 EMA (376.39)"
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "signal": {
+        "symbol": "DDBL",
+        "date": "2026-12-16",
+        "open": 861.0,
+        "high": 863.0,
+        "low": 856.0,
+        "close": 859.9,
+        "volume": 6035.0,
+        "ema20": 860.47,
+        "ema200": 853.33,
+        "rsi": 49.3,
+        "vol_ma20": 10782.0,
+        "atr": 11.66,
+        "above_200": true,
+        "rsi_dip": true,
+        "green_near_20": false,
+        "volume_ok": false,
+        "entry": false,
+        "exit_reasons": [
+          "Close below 20 EMA (860.47)"
+        ]
+      },
+      "position": {
+        "entry_date": "2026-12-15",
+        "entry_price": 861.0,
+        "ema20": 860.53,
+        "ema200": 852.96,
+        "rsi": 50.2
+      }
     },
-    "SBL": {
-      "entry_date": "2026-12-15",
-      "entry_price": 435.0,
-      "ema20": 436.93,
-      "ema200": 409.54,
-      "rsi": 48.5
+    {
+      "signal": {
+        "symbol": "SBL",
+        "date": "2026-12-16",
+        "open": 435.0,
+        "high": 438.8,
+        "low": 430.1,
+        "close": 435.0,
+        "volume": 64699.0,
+        "ema20": 436.74,
+        "ema200": 410.58,
+        "rsi": 48.5,
+        "vol_ma20": 82627.0,
+        "atr": 11.17,
+        "above_200": true,
+        "rsi_dip": true,
+        "green_near_20": false,
+        "volume_ok": false,
+        "entry": false,
+        "exit_reasons": [
+          "Close below 20 EMA (436.74)"
+        ]
+      },
+      "position": {
+        "entry_date": "2026-12-15",
+        "entry_price": 435.0,
+        "ema20": 436.93,
+        "ema200": 409.54,
+        "rsi": 48.5
+      }
+    }
+  ],
+  "open_positions": {
+    "TPC": {
+      "entry_date": "2026-12-16",
+      "entry_price": 375.3,
+      "ema20": 376.39,
+      "ema200": 369.0,
+      "rsi": 48.7
     }
   },
-  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-16*\n\n\ud83d\udfe2 *ENTRY FOUND:* none\n\n\ud83d\uded1 *EXIT FOUND:* none\n\n_Scanned 356 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
+  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-16*\n\n\ud83d\udfe2 *ENTRY FOUND (1)*\n_Price > 200 EMA \u00b7 RSI 38\u201348 \u00b7 green 20 EMA bounce \u00b7 vol > MA20_\n\n\u2022 *TPC* @ Rs 375.30\n  200 EMA 369.00 | 20 EMA 376.39 | RSI 48.7\n  Vol 1.1\u00d7 MA20 | O 374.00 H 381.00 L 372.00\n\n\ud83d\uded1 *EXIT FOUND (2)*\n\n\u2022 *DDBL* @ Rs 859.90 | P/L -0.1%\n  Entered Rs 861.0 on 2026-12-15\n  Reason: Close below 20 EMA (860.47)\n\n\u2022 *SBL* @ Rs 435.00 | P/L +0.0%\n  Entered Rs 435.0 on 2026-12-15\n  Reason: Close below 20 EMA (436.74)\n\n_Scanned 356 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
   "telegram_ok": true
 }
