@@ -1,30 +1,9 @@
 {
-  "as_of": "2026-12-18",
-  "generated_at": "2026-12-20T16:11:45Z",
+  "as_of": "2026-12-21",
+  "generated_at": "2026-12-21T20:17:24Z",
   "scanned": 355,
   "skipped": 29,
-  "entries": [
-    {
-      "symbol": "BFC",
-      "date": "2026-12-18",
-      "open": 470.0,
-      "high": 484.3,
-      "low": 460.0,
-      "close": 480.3,
-      "volume": 63639.0,
-      "ema20": 479.26,
-      "ema200": 474.27,
-      "rsi": 51.5,
-      "vol_ma20": 63440.0,
-      "atr": 20.61,
-      "above_200": true,
-      "rsi_dip": true,
-      "green_near_20": true,
-      "volume_ok": true,
-      "entry": true,
-      "exit_reasons": []
-    }
-  ],
+  "entries": [],
   "exits": [],
   "open_positions": {
     "TPC": {
@@ -42,6 +21,6 @@
       "rsi": 51.5
     }
   },
-  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-18*\n\n\ud83d\udfe2 *ENTRY FOUND (1)*\n_Price > 200 EMA \u00b7 RSI 38\u201348 \u00b7 green 20 EMA bounce \u00b7 vol > MA20_\n\n\u2022 *BFC* @ Rs 480.30\n  200 EMA 474.27 | 20 EMA 479.26 | RSI 51.5\n  Vol 1.0\u00d7 MA20 | O 470.00 H 484.30 L 460.00\n\n\ud83d\uded1 *EXIT FOUND:* none\n\n_Scanned 355 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
+  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-21*\n\n\ud83d\udfe2 *ENTRY FOUND:* none\n\n\ud83d\uded1 *EXIT FOUND:* none\n\n_Scanned 355 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
   "telegram_ok": true
 }
