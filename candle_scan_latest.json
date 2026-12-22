@@ -1,10 +1,85 @@
 {
   "as_of": "2026-12-21",
-  "generated_at": "2026-12-21T20:17:24Z",
+  "generated_at": "2026-12-22T18:07:08Z",
   "scanned": 355,
   "skipped": 29,
-  "entries": [],
-  "exits": [],
+  "entries": [
+    {
+      "symbol": "NHDL",
+      "date": "2026-12-21",
+      "open": 645.9,
+      "high": 650.0,
+      "low": 644.0,
+      "close": 647.0,
+      "volume": 3947.0,
+      "ema20": 646.13,
+      "ema200": 646.02,
+      "rsi": 51.6,
+      "vol_ma20": 3027.0,
+      "atr": 10.06,
+      "above_200": true,
+      "rsi_dip": true,
+      "green_near_20": true,
+      "volume_ok": true,
+      "entry": true,
+      "exit_reasons": []
+    },
+    {
+      "symbol": "PRSF",
+      "date": "2026-12-21",
+      "open": 12.6,
+      "high": 12.75,
+      "low": 12.57,
+      "close": 12.75,
+      "volume": 180700.0,
+      "ema20": 12.78,
+      "ema200": 12.32,
+      "rsi": 49.7,
+      "vol_ma20": 174622.0,
+      "atr": 0.21,
+      "above_200": true,
+      "rsi_dip": true,
+      "green_near_20": true,
+      "volume_ok": true,
+      "entry": true,
+      "exit_reasons": [
+        "Close below 20 EMA (12.78)"
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "signal": {
+        "symbol": "BFC",
+        "date": "2026-12-21",
+        "open": 480.3,
+        "high": 481.8,
+        "low": 473.3,
+        "close": 478.0,
+        "volume": 9267.0,
+        "ema20": 479.14,
+        "ema200": 473.68,
+        "rsi": 50.3,
+        "vol_ma20": 62014.0,
+        "atr": 18.0,
+        "above_200": true,
+        "rsi_dip": true,
+        "green_near_20": false,
+        "volume_ok": false,
+        "entry": false,
+        "exit_reasons": [
+          "Close below 20 EMA (479.14)"
+        ]
+      },
+      "position": {
+        "entry_date": "2026-12-18",
+        "entry_price": 480.3,
+        "ema20": 479.26,
+        "ema200": 474.27,
+        "rsi": 51.5
+      }
+    }
+  ],
   "open_positions": {
     "TPC": {
       "entry_date": "2026-12-16",
@@ -13,14 +88,21 @@
       "ema200": 369.0,
       "rsi": 48.7
     },
-    "BFC": {
-      "entry_date": "2026-12-18",
-      "entry_price": 480.3,
-      "ema20": 479.26,
-      "ema200": 474.27,
-      "rsi": 51.5
+    "NHDL": {
+      "entry_date": "2026-12-21",
+      "entry_price": 647.0,
+      "ema20": 646.13,
+      "ema200": 646.02,
+      "rsi": 51.6
+    },
+    "PRSF": {
+      "entry_date": "2026-12-21",
+      "entry_price": 12.75,
+      "ema20": 12.78,
+      "ema200": 12.32,
+      "rsi": 49.7
     }
   },
-  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-21*\n\n\ud83d\udfe2 *ENTRY FOUND:* none\n\n\ud83d\uded1 *EXIT FOUND:* none\n\n_Scanned 355 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
+  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-21*\n\n\ud83d\udfe2 *ENTRY FOUND (2)*\n_Price > 200 EMA \u00b7 RSI 38\u201348 \u00b7 green 20 EMA bounce \u00b7 vol > MA20_\n\n\u2022 *NHDL* @ Rs 647.00\n  200 EMA 646.02 | 20 EMA 646.13 | RSI 51.6\n  Vol 1.3\u00d7 MA20 | O 645.90 H 650.00 L 644.00\n\n\u2022 *PRSF* @ Rs 12.75\n  200 EMA 12.32 | 20 EMA 12.78 | RSI 49.7\n  Vol 1.0\u00d7 MA20 | O 12.60 H 12.75 L 12.57\n\n\ud83d\uded1 *EXIT FOUND (1)*\n\n\u2022 *BFC* @ Rs 478.00 | P/L -0.5%\n  Entered Rs 480.3 on 2026-12-18\n  Reason: Close below 20 EMA (479.14)\n\n_Scanned 355 stocks (29 skipped, need 200+ days)._\n_Not financial advice._\n",
   "telegram_ok": true
 }
