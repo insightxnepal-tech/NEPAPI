@@ -85,6 +85,12 @@ logger = logging.getLogger(__name__)
 nepseAsync = AsyncNepse()
 nepseAsync.setTLSVerification(False)
 
+from terminal_api import create_terminal_router
+from terminal_provider import TerminalNepseProvider
+
+terminalProvider = TerminalNepseProvider()
+app.include_router(create_terminal_router(terminalProvider))
+
 routes = {
     "Health": "/health",
     "Docs": "/docs",

@@ -1,8 +1,8 @@
 # Builder stage
-FROM python:3.12.8-alpine AS builder
+FROM python:3.12-slim AS builder
 
-# Install only necessary build dependencies
-RUN apk add --no-cache git gcc musl-dev
+RUN apt-get update && apt-get install -y --no-install-recommends git build-essential \
+    && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
 COPY requirements.txt .
@@ -11,19 +11,22 @@ COPY requirements.txt .
 RUN pip install --user --no-cache-dir -r requirements.txt
 
 # Final stage
-FROM python:3.12.8-alpine
+FROM python:3.12-slim
 WORKDIR /app
 
 # Copy built packages and app code
 COPY --from=builder /root/.local /root/.local
 ENV PATH=/root/.local/bin:$PATH
+ENV PYTHONDONTWRITEBYTECODE=1
 COPY server.py ./
+COPY terminal_api.py terminal_data.py terminal_provider.py financial_reports.py ./
 COPY socketServer.py ./
 COPY mcp_server.py ./
 COPY validator.py ./
 COPY rate_limiter.py ./
 COPY start_servers.py ./
 COPY stockmap.json ./
+COPY nepse/ ./nepse/
 COPY updateStocksMap.py ./
 COPY test_mcp.py ./
 COPY test_rate_limiting.py ./
