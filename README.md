@@ -1,5 +1,51 @@
 # NEPSE API
 
+## SANISH TERMINAL PRO — local research workspace
+
+This repository now includes the first functional vertical slice of a local-first financial terminal. It is built on the existing FastAPI/NEPSE integration and adds a Next.js workspace for provider-backed NEPSE market snapshots, company search, quotes, historical closing-price charts, and browser-persistent watchlists.
+
+### Start locally with Docker
+
+Docker Compose builds both services and binds them to loopback only:
+
+```sh
+docker compose up --build
+```
+
+Open [http://localhost:3000](http://localhost:3000). The API remains available at `http://localhost:8000/docs`. Use `docker compose down` to stop the services.
+
+### Start without Docker
+
+Install the repository's Python dependencies, start the API, then start the web app in another terminal:
+
+```sh
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python -m uvicorn server:app --host 127.0.0.1 --port 8000
+```
+
+```sh
+cd apps/web
+npm ci
+cp .env.example .env.local
+npm run dev
+```
+
+The API uses the repository's existing unofficial NEPSE provider; no paid API key is needed. Search, market snapshots and quotes use provider responses, and history charts use dated closing prices returned by the provider. When the provider is temporarily unavailable, explicitly timestamped cached data is used where available. Watchlists and display preferences are stored in browser local storage and are not sent to a database.
+
+### Scope and limitations
+
+This is a NEPSE-only foundation, not a complete global financial terminal. Market data is unofficial and subject to the educational/research-use restrictions and accuracy disclaimers below. The application does not claim real-time guarantees, fabricate missing prices, or execute trades. PostgreSQL, global providers, advanced financial modules, and server-side user/workspace persistence are not part of this initial slice.
+
+### Implementation roadmap
+
+1. **Foundation (current):** Next.js terminal shell, existing FastAPI backend, provider-normalized market/search/quote/history endpoints, Lightweight Charts close-price series, persistent browser watchlist, local-only Compose deployment.
+2. **Market intelligence:** permitted global data providers, fundamentals, macroeconomic series, market/news workspaces, and coverage-aware screeners.
+3. **Analytics:** portfolio/transaction storage, risk measures, technical indicators, alerts, and options calculations with documented assumptions.
+4. **Quant and local AI:** reproducible backtesting, local Ollama research workflows, source-grounded document analysis, and citations.
+5. **Reliability and persistence:** database migrations, saved workspace layouts, broader automated/API/browser coverage, and performance/security hardening.
+
 ![Build and Push Docker Image](https://github.com/surajrimal07/NepseAPI/actions/workflows/docker-build.yml/badge.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)

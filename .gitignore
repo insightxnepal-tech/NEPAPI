@@ -4,8 +4,13 @@ __*
 !__main__.py
 !.gitignore
 !.github/
+!.dockerignore
+!.env.example
 build/
 nepse.egg-info/
 .vercel
 venv/
 .venv/
+node_modules/
+.next/
+*.tsbuildinfo
