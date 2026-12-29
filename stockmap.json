@@ -1409,6 +1409,16 @@
     "sector": "Life Insurance",
     "internalSector": "Life Insurance"
   },
+  "NIL": {
+    "name": "Neco Insurance Limited",
+    "sector": "Non Life Insurance",
+    "internalSector": "Non Life Insurance"
+  },
+  "NILPO": {
+    "name": "Neco Insurace Co. Ltd. Promoter",
+    "sector": "Promoter Share",
+    "internalSector": "Promoter Share"
+  },
   "NBBD2085": {
     "name": "10.25% NBBL Debenture 2085",
     "sector": "Commercial Banks",
