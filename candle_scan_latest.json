@@ -1,10 +1,42 @@
 {
   "as_of": "2026-12-28",
-  "generated_at": "2026-12-28T21:48:43Z",
-  "scanned": 337,
-  "skipped": 25,
+  "generated_at": "2026-12-29T18:39:22Z",
+  "scanned": 355,
+  "skipped": 28,
   "entries": [],
-  "exits": [],
+  "exits": [
+    {
+      "signal": {
+        "symbol": "NICD88",
+        "date": "2026-12-28",
+        "open": 1130.4,
+        "high": 1135.3,
+        "low": 1135.3,
+        "close": 1135.3,
+        "volume": 25.0,
+        "ema20": 1142.52,
+        "ema200": 1111.66,
+        "rsi": 46.4,
+        "vol_ma20": 69.0,
+        "atr": 3.08,
+        "above_200": true,
+        "rsi_dip": true,
+        "green_near_20": true,
+        "volume_ok": false,
+        "entry": false,
+        "exit_reasons": [
+          "Close below 20 EMA (1142.52)"
+        ]
+      },
+      "position": {
+        "entry_date": "2026-12-23",
+        "entry_price": 1130.4,
+        "ema20": 1143.28,
+        "ema200": 1113.18,
+        "rsi": 41.6
+      }
+    }
+  ],
   "open_positions": {
     "EBL": {
       "entry_date": "2026-12-23",
@@ -34,13 +66,6 @@
       "ema200": 410.31,
       "rsi": 49.2
     },
-    "NICD88": {
-      "entry_date": "2026-12-23",
-      "entry_price": 1130.4,
-      "ema20": 1143.28,
-      "ema200": 1113.18,
-      "rsi": 41.6
-    },
     "PCBL": {
       "entry_date": "2026-12-23",
       "entry_price": 279.0,
@@ -49,6 +74,6 @@
       "rsi": 53.9
     }
   },
-  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-28*\n\n\ud83d\udfe2 *ENTRY FOUND:* none\n\n\ud83d\uded1 *EXIT FOUND:* none\n\n_Scanned 337 stocks (25 skipped, need 200+ days)._\n_Not financial advice._\n",
+  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-28*\n\n\ud83d\udfe2 *ENTRY FOUND:* none\n\n\ud83d\uded1 *EXIT FOUND (1)*\n\n\u2022 *NICD88* @ Rs 1135.30 | P/L +0.4%\n  Entered Rs 1130.4 on 2026-12-23\n  Reason: Close below 20 EMA (1142.52)\n\n_Scanned 355 stocks (28 skipped, need 200+ days)._\n_Not financial advice._\n",
   "telegram_ok": true
 }
