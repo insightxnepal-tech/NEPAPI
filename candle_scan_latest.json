@@ -1,65 +1,10 @@
 {
-  "as_of": "2026-12-29",
-  "generated_at": "2026-12-30T18:29:02Z",
+  "as_of": "2026-12-31",
+  "generated_at": "2026-12-31T18:36:06Z",
   "scanned": 355,
   "skipped": 28,
-  "entries": [
-    {
-      "symbol": "GHL",
-      "date": "2026-12-29",
-      "open": 288.0,
-      "high": 307.9,
-      "low": 287.1,
-      "close": 303.9,
-      "volume": 388462.0,
-      "ema20": 306.99,
-      "ema200": 264.2,
-      "rsi": 47.1,
-      "vol_ma20": 254986.0,
-      "atr": 11.53,
-      "above_200": true,
-      "rsi_dip": true,
-      "green_near_20": true,
-      "volume_ok": true,
-      "entry": true,
-      "exit_reasons": [
-        "Close below 20 EMA (306.99)"
-      ]
-    }
-  ],
-  "exits": [
-    {
-      "signal": {
-        "symbol": "SBI",
-        "date": "2026-12-29",
-        "open": 428.0,
-        "high": 434.0,
-        "low": 419.0,
-        "close": 419.0,
-        "volume": 39045.0,
-        "ema20": 423.84,
-        "ema200": 411.53,
-        "rsi": 44.3,
-        "vol_ma20": 76189.0,
-        "atr": 13.27,
-        "above_200": true,
-        "rsi_dip": true,
-        "green_near_20": false,
-        "volume_ok": false,
-        "entry": false,
-        "exit_reasons": [
-          "Close below 20 EMA (423.84)"
-        ]
-      },
-      "position": {
-        "entry_date": "2026-12-23",
-        "entry_price": 424.0,
-        "ema20": 423.96,
-        "ema200": 410.31,
-        "rsi": 49.2
-      }
-    }
-  ],
+  "entries": [],
+  "exits": [],
   "open_positions": {
     "EBL": {
       "entry_date": "2026-12-23",
@@ -97,6 +42,6 @@
       "rsi": 47.1
     }
   },
-  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-29*\n\n\ud83d\udfe2 *ENTRY FOUND (1)*\n_Price > 200 EMA \u00b7 RSI 38\u201348 \u00b7 green 20 EMA bounce \u00b7 vol > MA20_\n\n\u2022 *GHL* @ Rs 303.90\n  200 EMA 264.20 | 20 EMA 306.99 | RSI 47.1\n  Vol 1.5\u00d7 MA20 | O 288.00 H 307.90 L 287.10\n\n\ud83d\uded1 *EXIT FOUND (1)*\n\n\u2022 *SBI* @ Rs 419.00 | P/L -1.2%\n  Entered Rs 424.0 on 2026-12-23\n  Reason: Close below 20 EMA (423.84)\n\n_Scanned 355 stocks (28 skipped, need 200+ days)._\n_Not financial advice._\n",
+  "message": "\ud83d\udd6f\ufe0f *Daily Candle Scan \u2014 2026-12-31*\n\n\ud83d\udfe2 *ENTRY FOUND:* none\n\n\ud83d\uded1 *EXIT FOUND:* none\n\n_Scanned 355 stocks (28 skipped, need 200+ days)._\n_Not financial advice._\n",
   "telegram_ok": true
 }
