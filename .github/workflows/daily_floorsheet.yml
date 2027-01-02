@@ -3,8 +3,8 @@ name: Daily NEPSE Floorsheet Fetcher
 on:
   schedule:
     # 4:00 PM NPT is 10:15 AM UTC
-    # Market days are Sunday through Thursday.
-    - cron: '15 10 * * 0-4'
+    # Run Monday through Friday.
+    - cron: '15 10 * * 1-5'
   workflow_dispatch: # Allow manual trigger
 
 jobs:
